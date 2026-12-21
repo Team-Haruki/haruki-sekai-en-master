@@ -1,0 +1,11 @@
+{
+  "systemProfile": "production",
+  "appVersion": "6.2.0",
+  "multiPlayVersion": "len",
+  "dataVersion": "6.2.0.1",
+  "assetVersion": "6.2.0.1",
+  "appHash": "513bc77d-9ae1-4335-8176-35db2d74523d",
+  "assetHash": "931bd1dc-dbdb-481d-b653-6d46936ea5bb",
+  "appVersionStatus": "available",
+  "cdnVersion": 0
+}
